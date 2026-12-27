@@ -236,7 +236,9 @@ def integrity(flip):
     entries = ROOT.joinpath("SHA256SUMS.txt").read_text("utf8").splitlines()
     pairs = [line.split("  ",1) for line in entries if not line.startswith("#")]
     check("hashes", len(pairs)==len(files) and {n for _,n in pairs}==files and
-          {p.name for p in ROOT.iterdir()}==files|{"SHA256SUMS.txt"})
+          {p.name for p in ROOT.iterdir()
+           if not (p.name == ".git" and p.is_dir())
+           and not (p.name == ".gitattributes" and p.is_file())}==files|{"SHA256SUMS.txt"})
     for digest,name in pairs:
         if name in files:
             data = ROOT.joinpath(name).read_bytes()+b"x"*flip
