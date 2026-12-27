@@ -1,0 +1,10 @@
+75f9522f616b6239db0c92aa1fbee692629e9dabedf5de38d464f42d4ebf4232  CITATION.cff
+51ca6aeaba5f571fac9905e1a2755069c66bcc9f62fdc06e254155778a81d6e9  LICENSE
+140991e63e6cd12d102e1635c2ddb62b50c43a57ae123a9082993f9acdac884c  MANUSCRIPT.md
+c10eed670b7c7cb4dd2246c75bda6cf11af1931d4f8bae57a62fdcbac3c72235  MANUSCRIPT.pdf
+306938ccf2191c384531251182417986790821b73a6a46add7cb5b621075e4dd  MANUSCRIPT.tex
+cce0b607cd871f92807cdbd87c8a273b8eb4cc35965b07e7e45769af00897254  README.md
+228a60d11febf39c5d49525eb8e5e240abc9462223181d5aee4307dc7aa1d6b5  SUMMARY_KO.md
+93644bf85125f694ffdc80c7b3db88648b6ad9435c4775fe207e1839bdce74cd  verify.py
+# Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
+# Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.

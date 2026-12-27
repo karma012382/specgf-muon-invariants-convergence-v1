@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the manuscript and verification code."
+title: "Polynomial invariants and convergence of spectral gradient flow in matrix factorization"
+authors:
+  - family-names: "Kim"
+    given-names: "Kangsu"
+    orcid: "https://orcid.org/0009-0003-3133-8151"
+    affiliation: "KΛRMA Research"
+    email: "KARMA082@proton.me"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/karma012382/specgf-muon-invariants-convergence-v1"
