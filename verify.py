@@ -232,7 +232,7 @@ def critical(flip):
 
 
 def integrity(flip):
-    files = {"CITATION.cff","SUMMARY_KO.md","LICENSE","MANUSCRIPT.md","MANUSCRIPT.pdf","MANUSCRIPT.tex","README.md","verify.py"}
+    files = {"CITATION.cff","LICENSE","MANUSCRIPT.md","MANUSCRIPT.pdf","MANUSCRIPT.tex","README.md","verify.py"}
     entries = ROOT.joinpath("SHA256SUMS.txt").read_text("utf8").splitlines()
     pairs = [line.split("  ",1) for line in entries if not line.startswith("#")]
     check("hashes", len(pairs)==len(files) and {n for _,n in pairs}==files and
