@@ -3,7 +3,7 @@ ecf07a58db7a2c5ba250cd76393fc65352496a881e116173b3b312c4a5be1947  CITATION.cff
 33774f095e27c524d38b599cdfef8525ab702aeb3b82d16770f86e2e171c59db  MANUSCRIPT.md
 d7c2f1cd3dfa98b72544e97e9711cf1080f3421257fac03c4ad767b7e1e09eaa  MANUSCRIPT.pdf
 fb96053f1af21c061cbc7835548c5ad30d0e3ba44156d04c5e45fc54393f677a  MANUSCRIPT.tex
-f1895f209d27bc4eae3db0b0822bd2a8837a1ee46908124f49069c176c15efc7  README.md
+1894ea58a68c2a32dc2bd75c0fcaf7fe9d6ea96d4b965671d970bf5cd357e57d  README.md
 27a61fcee238f3e56a50f62b65b8e82aac6c9ca7fe8dc8eb29a280eb4ba4f3c1  verify.py
 # Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
 # Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof search, exact-integer verification, and drafting. I directed the research, set the verification standards, reviewed all results, and take full responsibility for the content.
