@@ -2,6 +2,8 @@
 
 Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
 
+Version 1.0.1 · 2026-12-30 · MIT
+
 Factor a matrix Y as AB and train both factors by spectral gradient flow, a continuous-time model of Muon-type updates in which every singular value s of each factor's gradient becomes s/√(s²+β). For fixed β > 0 we prove that the flow stays bounded and converges to a single critical point from every initialization, and to a global minimizer from almost every one. Kang, Yun, Shin, Cho and Yun (arXiv:2602.06385v2, p. 7) had left boundedness for arbitrary initializations unresolved. We also prove their conjecture that the flow has only constant polynomial invariants: with Y of size m by n and hidden width r, this holds for every r < m + n, and for r ≥ m + n the maximal minors of the stacked matrix (A; Bᵀ) generate all of them. The proofs are in MANUSCRIPT.pdf; MANUSCRIPT.tex and MANUSCRIPT.md have the same text.
 
 ## Reproduce the finite checks
@@ -17,7 +19,7 @@ The first run should print BAD=0 and exit 0. The second must detect a discrepanc
 
 The calculations use integers and exact rational arithmetic. FloatOps counts floating-point literals and true division in the script. The dimension test uses elementary row operations on polynomials and the low-width test uses the Euler and weighted-degree operators. See Section 7 for degrees and samples. The theorems are proved by hand, with finite exact checks. Discrete Muon and global continuation across compact polar rank changes are outside the scope.
 
-The PDF was typeset with Tectonic 0.17.0 and SOURCE_DATE_EPOCH=1798329600. Rebuild a separate copy of the TeX file with that environment variable set using `tectonic -X compile MANUSCRIPT.tex`.
+Rebuild a separate copy of the TeX file using `pdflatex MANUSCRIPT.tex`.
 
 ## Primary sources
 

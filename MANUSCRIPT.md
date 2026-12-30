@@ -1,6 +1,6 @@
 # Polynomial invariants and convergence of spectral gradient flow in matrix factorization
 
-Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me
+Kangsu Kim | ORCID 0009-0003-3133-8151 | KΛRMA Research | KARMA082@proton.me | v1.0.1 · 30 December 2026
 
 **Abstract.** Factor $AB\approx Y$ with hidden width $r$ under the loss $\tfrac12\|AB-Y\|^2$, and let each factor follow its own gradient with every singular value $s$ replaced by $s/\sqrt{s^2+\beta}$. We prove that for fixed $\beta>0$ this spectral gradient flow stays bounded and converges to a single critical point from every initialization, and that the limit is a global minimizer for Lebesgue almost every initialization. This answers the question of boundedness for arbitrary initializations left unresolved by Kang, Yun, Shin, Cho and Yun [1] and removes the divergent alternative from their Theorem 5.4. We also prove their conjecture that the flow has only constant polynomial invariants. For every fixed target $Y$ of size $m$ by $n$ there is no nonconstant one when $r<m+n$, which contains their range $r\le\min(m,n)$. When $r\ge m+n$, the maximal minors of the stacked matrix with blocks $A$ and $B^\top$ generate all of them. The classification also holds for the exact polar factor, on the region where both gradients have maximal rank, and for every continuous spectral map with a finite positive limit at infinity. The boundedness proof controls the change of $A^\top A-BB^\top$ by the decrease of the loss.
 
@@ -140,7 +140,7 @@ In an eigenbasis of $C$ this operator is diagonal on monomials in $B$, with eige
 
 ---
 
-### 3.3. An independent algebraic argument for positive smoothing
+### 3.3. A separate algebraic argument for positive smoothing
 
 Keep $r\le\min(m,n)$ and $\beta>0$. The relative scaling $(tA,B/t)$ preserves $E$ and sends $(G,H)$ to $(G/t,tH)$. At a full gradient rank pair, group repeated singular values as $G=\sum_s sU_s$, $H=\sum_u uV_u$, where each block sums the corresponding singular outer products. For $t>0$, evaluating derivatives at the scaled pair gives
 
@@ -288,7 +288,7 @@ $$
 
 by clearing denominators and checking signs before squaring, for $k\in\{1,2,5\}$, $h\in\{0,1,12\}$ and $t=10^j$, $j\in\{1,2,4,8,16,32,64\}$, where $h=0$ stands for the polar map $T$. These include a rank-one gradient in a two-by-three space.
 
-**Scope.** The theorems are proved by hand, with finite exact checks. No Lean formalization of these proofs is claimed. Global existence and uniqueness across rank changes for $T$, discrete Muon, momentum, weight decay and global-minimum probabilities under singular initialization laws remain outside the conclusions.
+**Scope.** The theorems are proved by hand, with finite exact checks. Global existence and uniqueness across rank changes for $T$, discrete Muon, momentum, weight decay and global-minimum probabilities under singular initialization laws remain outside the conclusions.
 
 ---
 
