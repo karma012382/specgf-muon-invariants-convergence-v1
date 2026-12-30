@@ -13,9 +13,9 @@ python -I -B -X utf8 verify.py
 python -I -B -X utf8 verify.py --force-fail
 ```
 
-The first run should print BAD=0 and exit 0. The second must detect a discrepancy in every section and exit 1. A missed section in this diagnostic mode gives exit 2. Work on an unchanged extraction. The verifier checks the exact file set and every SHA-256 entry except the manifest itself. Its PDF check covers the header, cross-reference location, end marker, digest and JavaScript names in raw and Flate data. This is a check of the supplied PDF, not a general PDF validator.
+The first run should print BAD=0 and exit 0. The second must detect a discrepancy in every section and exit 1. A missed section in this diagnostic mode gives exit 2. Work on an unchanged extraction. The verifier checks the exact file set and every SHA-256 entry except the manifest itself. Its PDF check covers the header, cross-reference location, end marker, digest and JavaScript names in raw and Flate data.
 
-The calculations use integers and exact rational arithmetic. FloatOps counts floating-point literals and true division in the script. The dimension test uses elementary row operations on polynomials and the low-width test uses the Euler and weighted-degree operators. See Section 7 for degrees and samples. The theorems are proved by hand, with finite exact checks. No Lean formalization is claimed, and discrete Muon or global continuation across compact polar rank changes remain outside the conclusions.
+The calculations use integers and exact rational arithmetic. FloatOps counts floating-point literals and true division in the script. The dimension test uses elementary row operations on polynomials and the low-width test uses the Euler and weighted-degree operators. See Section 7 for degrees and samples. The theorems are proved by hand, with finite exact checks. Discrete Muon and global continuation across compact polar rank changes are outside the scope.
 
 The PDF was typeset with Tectonic 0.17.0 and SOURCE_DATE_EPOCH=1798329600. Rebuild a separate copy of the TeX file with that environment variable set using `tectonic -X compile MANUSCRIPT.tex`.
 
